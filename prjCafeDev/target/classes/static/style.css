@@ -1,0 +1,81 @@
+body {
+     font-family: "Georgia", serif;
+     background: #f4efe6;
+     margin: 0;
+     padding: 20px;
+     text-align: center;
+     color: #4a3f35;
+   }
+
+   h1 {
+     font-size: 40px;
+     color: #8b6846;
+     margin-bottom: 10px;
+   }
+
+   h2 {
+     color: rgb(128, 0, 0);
+     margin-bottom: 10px;
+   }
+
+   .container {
+     display: flex;
+     flex-wrap: wrap;
+     justify-content: center;
+     gap: 20px;
+   }
+
+   .card {
+     background: #fffaf3;
+     padding: 20px;
+     border-radius: 15px;
+     width: 350px;
+     box-shadow: 0 6px 20px rgba(120, 90, 60, 0.2);
+     border: 1px solid #e5d8c7;
+   }
+
+   input {
+     display: block;
+     width: 90%;
+     padding: 10px;
+     margin: 10px auto;
+     border-radius: 8px;
+     border: 1px solid #d6c5b4;
+     background: #fdfaf5;
+     font-family: Georgia, serif;
+   }
+
+   input:focus {
+     outline: none;
+     border-color: #a67c52;
+     box-shadow: 0 0 5px rgba(166,124,82,0.3);
+   }
+
+   button {
+     background: #a67c52;
+     color: white;
+     border: none;
+     padding: 10px 15px;
+     border-radius: 20px;
+     cursor: pointer;
+     transition: 0.3s;
+     font-family: Georgia, serif;
+   }
+
+   button:hover {
+     background: #8b6846;
+     transform: scale(1.05);
+   }
+
+   pre {
+     background: #f8f3ec;
+     color: #3e3328;
+     padding: 10px;
+     border-radius: 10px;
+     text-align: left;
+     max-height: 180px;
+     overflow-y: auto;
+     border: 1px solid #e0d3c2;
+   }
+ 
+	 
